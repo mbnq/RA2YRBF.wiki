@@ -20,6 +20,7 @@ Play solo, with allied AI, or with another player in co-op.
 ***
 
 The mod is highly customized and isn't easy to play, 
+
 so please play around with it a bit before you decide whether you like it or not.
 
 ![screenshot 3 should be here...](http://bruteforce.mbnq.pl/screens/mbnqbfscr3.png)
