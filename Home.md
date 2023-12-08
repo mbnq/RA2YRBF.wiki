@@ -5,6 +5,8 @@ Using Einstein's time machine, you have escaped with your soldiers to an unspeci
 
 Unfortunately, Yuri has pursued you. Expand your base, train new soldiers, defend against an army of mind-controlled animals and clones then destroy Yuri!
 
+[https://www.youtube.com/watch?v=ZjKZHnCIoAw](Trailer #1)
+
 You only have access to basic units. To get better stuff, look for scattered supply packs that contain random buildings, units, and bonuses.
 
 ![screenshot 1 should be here...](http://bruteforce.mbnq.pl/screens/mbnqbfscr1.png)
