@@ -1,4 +1,6 @@
 
+Current mod status - [click here](https://www.moddb.com/mods/cc-brute-force/forum/thread/multiplayer)
+
 ***
 
 Using Einstein's time machine, you have escaped with your soldiers to an unspecified point in time from a world conquered by Yuri and his clones. 
