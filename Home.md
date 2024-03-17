@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=ZjKZHnCIoAw
 
 You only have access to basic units. To get better stuff, look for scattered supply packs that contain random buildings, units, and bonuses.
 
-![screenshot 1 should be here...](http://bruteforce.mbnq.pl/screens/mbnqbfscr1.png)
+![screenshot 1 should be here...](http://bruteforce.mbnq.pl/screens/brute_force_medium_default.png)
 
 ***
 
