@@ -1,6 +1,6 @@
 ***
 ***
-Current mod status - suspended - [click here](https://www.moddb.com/mods/cc-brute-force/forum/thread/multiplayer) for more info.
+Current mod status - WIP.
 ***
 ***
 
