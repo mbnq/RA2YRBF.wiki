@@ -10,8 +10,10 @@
 3.) Q: I think something's wrong with the tech advancement, cause I'm not able to build a War Factory, or any further buildings. 
      Just Power - Barracks - Refinery - Tech Oil Derrick .. and that's it.
 
-    A: You only have access to basic units. To get better stuff, look for scattered supply packs that contain random buildings, units, and bonuses.
-       There are also other ways to get more building options, you have to find them - thats the part of the game.
+    A: You only have access to basic units. To get better stuff, 
+       look for scattered supply packs that contain random buildings, units, and bonuses.
+       There are also other ways to get more building options, 
+       you have to find them - thats the part of the game.
 
 4.) Q: I can't play as Yuri
 
