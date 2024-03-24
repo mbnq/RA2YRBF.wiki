@@ -41,6 +41,18 @@
 
 	   4.) now unzip and copy files to your RA2YR game directory again from unblocked .zip
 
+7.) Q: I have already installed older version of the mod, how to update it?
+
+     A: at this point this is how you do that
+
+          1.) bf_uninstaller.bat from (new version of the mod zip)\tools\bf_tools\bf_uninstaller.zip
+
+          2.) follow the included readme
+
+          3.) unpack and install the new version of the mod
+
+          alt.) if you have good internet connection you can delete game then veriffy files with Steam or EA
+                after that unpack and install the new version of the mod
 
 ***
 Please ask questions in the comments on ModDB, Nexus Mods, GitHub or here: https://discord.gg/dJrpWAWj (#mod-brute-force channel)
