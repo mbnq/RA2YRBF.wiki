@@ -55,5 +55,13 @@
           alt.) if you have good internet connection you can delete game then veriffy files with Steam or EA
                 after that unpack and install the new version of the mod
 
+8.) Q: How to run BF from Steam Library?
+
+     A: To launch it via steam library go to Yuri's Revene properties, General, find launch options and put this into the edit box:
+             "yourpath\BFLauncher.exe" %command%
+
+        It should look like this (example):
+             "G:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II\BFLauncher.exe" %command%
+
 ***
 Please ask questions in the comments on ModDB, Nexus Mods, GitHub or here: https://discord.gg/dJrpWAWj (#mod-brute-force channel)
