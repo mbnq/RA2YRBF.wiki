@@ -57,7 +57,8 @@
 
 8.) Q: How to run BF from Steam Library?
 
-     A: To launch it via steam library go to Yuri's Revene properties, General, find launch options and put this into the edit box:
+     A: To launch it via steam library go to Yuri's Revene properties, 
+        General, find launch options and put this into the edit box:
              "yourpath\BFLauncher.exe" %command%
 
         It should look like this (example):
