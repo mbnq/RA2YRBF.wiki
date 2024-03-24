@@ -40,7 +40,7 @@
 
 	   1.) redownload RA2YRBF_0_X_XX.zip again (https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
 
-	   2.) click on this .zip file with right mouse button, then Properties
+	   2.) click on the downloaded .zip file with right mouse button, then Properties
 
 	   3.) look for Unblock option, use it and press ok
 
