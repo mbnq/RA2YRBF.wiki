@@ -33,7 +33,7 @@
 
       A: Thats related to Windows protection for files downloaded from the web. 
 
-	   1.) redownload RA2YRBF_0_X_XX.zip again
+	   1.) redownload RA2YRBF_0_X_XX.zip again (https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
 
 	   2.) click on this .zip file with right mouse button, then Properties
 
