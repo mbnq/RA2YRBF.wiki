@@ -72,4 +72,4 @@
              "G:\SteamLibrary\steamapps\common\Command & Conquer Red Alert II\BFLauncher.exe" %command%
 
 ***
-Please ask questions in the comments on [ModDB](https://www.moddb.com/mods/cc-brute-force/forum) or on [Discord](https://discord.gg/dJrpWAWj). Thank you!
+Please ask questions here [ModDB](https://www.moddb.com/mods/cc-brute-force/forum) or on [Discord](https://discord.gg/dJrpWAWj). Thank you!
