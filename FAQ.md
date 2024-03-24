@@ -48,7 +48,7 @@
           1.) take bf_uninstaller.bat from (new version of the mod zip)\tools\bf_tools\bf_uninstaller.zip
               and put it in your game directory
 
-          2.) follow the included readme
+          2.) run bf_uninstaller.bat and follow the instructions
 
           3.) unpack and install the new version of the mod
 
