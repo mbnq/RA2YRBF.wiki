@@ -30,6 +30,7 @@
 	   - (optional) using FinalAlert2 or Notepad++ to edit map manually is recommended
 
 6.) Q: BFLauncher.exe doesn't start at all
+
       A: Thats related to Windows protection for files downloaded from the web. 
 
 	   1.) redownload RA2YRBF_0_X_XX.zip again
