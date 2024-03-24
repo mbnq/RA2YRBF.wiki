@@ -3,9 +3,11 @@
 
     A: Not yet, but it will have one in the future
 
+
 2.) Q: I just installed this mod but it will not start because it says the MSVCP140.dll and another two .dll is missing.
 
     A: You need to install Latest supported Visual C++ Redistributable by Microsoft, both x64 and x86 versions.
+
 
 3.) Q: I think something's wrong with the tech advancement, cause I'm not able to build a War Factory, or any further buildings. 
      Just Power - Barracks - Refinery - Tech Oil Derrick .. and that's it.
@@ -15,9 +17,11 @@
        There are also other ways to get more building options, 
        you have to find them - thats the part of the game.
 
+
 4.) Q: I can't play as Yuri
 
     A: Yes, you can't, Yuri is meant to be main AI opponent in this mode, however Freemind Army may come in the future
+
 
 5.) Q: How to add my cool custom map?
 
@@ -28,6 +32,7 @@
 	   - (important!) if your map has other file extension (.yrm for example) change it to .map
 	   - (optional) sometimes map name (inside map file) must be identical as map filename
 	   - (optional) using FinalAlert2 or Notepad++ to edit map manually is recommended
+
 
 6.) Q: BFLauncher.exe doesn't start at all
 
@@ -40,6 +45,7 @@
 	   3.) look for Unblock option, use it and press ok
 
 	   4.) now unzip and copy files to your RA2YR game directory again from unblocked .zip
+
 
 7.) Q: I have already installed an older version of the mod, how do I update it?
 
@@ -54,6 +60,7 @@
 
           alt.) if you have good internet connection you can delete game then veriffy files with Steam or EA
                 after that unpack and install the new version of the mod
+
 
 8.) Q: How to run BF directly from the Steam Library?
 
