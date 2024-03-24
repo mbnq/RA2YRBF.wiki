@@ -41,7 +41,7 @@
 
 	   4.) now unzip and copy files to your RA2YR game directory again from unblocked .zip
 
-7.) Q: I have already installed older version of the mod, how to update it?
+7.) Q: I have already installed an older version of the mod, how do I update it?
 
      A: at this point this is how you do that
 
