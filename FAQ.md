@@ -45,7 +45,8 @@
 
      A: at this point this is how you do that
 
-          1.) bf_uninstaller.bat from (new version of the mod zip)\tools\bf_tools\bf_uninstaller.zip
+          1.) take bf_uninstaller.bat from (new version of the mod zip)\tools\bf_tools\bf_uninstaller.zip
+              and put it in your game directory
 
           2.) follow the included readme
 
