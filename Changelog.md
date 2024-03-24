@@ -1,0 +1,208 @@
+**Changes in 0.8.08**
+- mod launcher GUI improvements
+- removed some logics that was causing desynchronization in multiplayer
+- Yuri can fix bridges again
+- some other minor fixes and improvements
+- fixed wrong slide color in lobby
+- fixed soundtrack menu theme
+- yuri should fix bridges now
+- fixed some bugs related to ai transporting units
+- guard tower sight increased
+- firetruck name fixed
+- added animation for disappearing free slave unit
+- normal engineer cannot steal units (vehicles) no more
+- updated uninstaller
+- updated cncnet5.dll to the newest version
+- fixed game lobby gui placement
+- fixed no default starting units
+- updated main menu and lobby menus
+- removed obsolete files
+- ai stray settings fixed
+
+**Changes in 0.8.02**
+- Mod is now running on CnCNet ClientFirst version of working multiplayer via CnCNet(universal, works with old versions and Steam edition)
+
+**Changes in 0.7.86**
+- improved performance
+
+**Changes in 0.7.85**
+- minor bugfixes
+- mapfixes
+
+**Changes in 0.7.84**
+- AI improvements and minor bugfixes
+
+**Changes in 0.7.83**
+- AI Hordes are back
+
+**Changes in 0.7.82**
+- AI improvements
+
+**Changes in 0.7.81(2)**
+- new experimental AI scripts
+- fixed bug allowing player to build enemy AI spy
+- rewritten enemy AI spy scripts
+
+**Changes in 0.7.80**
+- Many fixes and improvements
+
+**Changes in 0.7.79**
+- Fixed some minor issues
+- Fixed Chronomedic AI
+- Added missing veteran cameos (icons)
+
+**Changes in 0.7.78**
+- Improved Brontosaurus
+- Reworked unit experience bons
+- Improved tutorial a little
+
+**Changes in 0.7.77**
+- New AI scripts
+- Improved performance a little
+- Fixed some minor issues
+- Yuri can build submarines now
+- Rebalanced AI naval warfare
+- New Yuri's superweapon
+- New dino: Brontosaurus
+- Fixed: T-Rex ambient sound
+- Fixed: T-Rex can attack ships and subs now
+- New version of cnc-ddraw
+- Introduced tutorial map (early version)
+- Fixed: some errors in txt strings
+
+**Changes in 0.7.73**
+- quickfix for 0.7.71-72 performance drops caused by bad AI loops
+- reduced amount of ally AI team members
+- new map
+
+**Changes in 0.7.71**
+- improved some of AI logics
+- cleaneup of AI code
+- fixed some minor issues
+
+**Changes in 0.7.70**
+- reworked most of AI scripts
+- fixed some minor issues
+- new map
+- reworked skirmish menu gui
+- fixed: german AI can build jumpjet medic now
+- fixed some sounds balance
+
+**Changes in 0.7.65**
+- reworked AI engineer scripts
+
+**Changes in 0.7.65**
+- quickfix to previous version
+
+**Changes in 0.7.64**
+- some minor AI fixes
+- new map
+
+**Changes in 0.7.63**
+- AI Improvements
+- Performance Improvements
+- Fixed Chrono Legionnaire
+- Tech Outpost can levelup now and get bounty
+- Another attempt to fix AI controlled engineers
+
+**Changes in 0.7.62**
+- AI improvements
+- Balance improvements
+
+**Changes in 0.7.61**
+- AI improvements
+- Fixed negative-damage units
+
+**Changes in 0.7.60**
+- fixed an AI issue causing FPS drop with broken engineer logic
+- fixed an AI issue causing not using spies
+- fixed an issue causing certain units being not avaiable in goodieCrates
+- fixed some other minor AI issues
+- improved performance a little
+- ChronoMedic should autoheal allies now
+
+**Changes in 0.7.58**
+- new shield animations
+- new shield sounds
+- some minor fixes and improvements
+
+**Changes in 0.7.58**
+- new animations
+- new sounds
+- Yuri can build UFO now
+- Improved AI
+- Other minor fixes and improvements
+
+**Changes in 0.7.56**
+- fixed some minor issues
+- improved performance
+- improved AI
+- new random units
+- new shields
+- new animations
+- trees doesn't block cells any more
+- new sounds
+- Fixed AI's Jumpjet Infantry
+
+**Changes in 0.7.53**
+- removed some of ally AI exploits
+- further improvements
+
+**Changes in 0.7.47**
+- improved launcher
+- batch launcher moved to the root (for players experiencing issues with .NET .dll files)
+- some minor fixes
+
+**Changes in 0.7.46**
+- new maps
+- further improvements
+
+**Changes in 0.7.45**
+- further improvements
+- patched launcher for better windows compatibility
+
+**Changes in 0.7.42**
+- Improved AI
+- Improved performance (a lot)
+
+**Changes in 0.7.40**
+- Milestone version.
+
+**Changes in 0.7.27**
+- improved AI
+- new sounds, maps and more...
+
+**Changes in 0.7.27**
+- a lot of changes and improvements
+
+**Changes in 0.7.10:**
+- Rebalanced country-bonuses
+- Improved AI
+- Improved stability and performance
+
+**Changes in 0.7.00:**
+- Added: New Yuri's creature > Wild Dogs
+- Added: Laser Wall
+- Added: New ambient sounds
+- Fixed: Medic wasn't able to heal sometimes
+- Fixed: Polish Flag
+- Changed: Robo tank no longer can move above the water
+- Added: New voice samples for Titan and Wolverine
+- Changed: some sidebar icons and other GUI elements
+- Improved AI... and more.
+
+**Changes in 0.6.80:**
+- Added 2 new maps
+- Added alternative launcher (testing multicore load spreading)
+- Added Cloakable Harvester (in random crates)
+- Buffed Conscript
+- Buffed Weather Storm
+- Reworked Medic's audio samples
+- Elite Sniper doesn't decloak to fire when on level 3 (2)
+- Added: New enemy creature for Animal Doomsday - FLOATER
+- Fixed a lot of AI scripting
+- Added sensors to Gap Generator, Spotlight Tower, Tactical Drone, Yuri's Radar
+- Non-unpacked RBCVs will chrono out (disappear) from the battlefield after some time
+- Same with Fail-cars, like above, for both players and AI - makes AI base not get spammed
+- Added Critical hits
+- Added animations for crit, punch (enemy crit), healing, repair, and more
