@@ -125,5 +125,5 @@ Rate of fire: +10%
 
 # YuriCountry
 ```
-Unknown
+AI ONLY!
 ```
