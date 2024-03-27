@@ -5,6 +5,8 @@
 - OmegaBolt
 - Otamaa (.boredexe)
 - ...and to all cool people from [C&C Mod Haven](https://discord.gg/U556VAdT)
+- [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
+- EA Los Angeles
 
 **Additional dependencies:**
 
@@ -18,7 +20,12 @@
 - Open Source SHP Builder: Banshee, Stucuk, PaD, VK
 - XCC Utilities: Olaf Van Der Spek
 - FinalAlert: Matthias Wagner and Contributors
+- Gimp https://www.gimp.org/
+- Image-Line https://www.image-line.com/
 - [QRes](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/QRes.License.txt)
 - [Newtonsoft](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/Newtonsoft.Json.License.txt)
 - [ZLIB](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/ZLIB.License.txt)
+
+- An author of 3 MCV-style vehicle voxels that I'm using, If you're reading it please let me know. I was trying to find you for a long time
+  but was unable to.
 
