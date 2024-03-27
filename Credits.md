@@ -26,6 +26,7 @@
 - Gimp https://www.gimp.org/
 - Image-Line https://www.image-line.com/
 - Audacity https://www.audacityteam.org/
+- N++ https://notepad-plus-plus.org/
 - [QRes](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/QRes.License.txt)
 - [Newtonsoft](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/Newtonsoft.Json.License.txt)
 - [ZLIB](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/ZLIB.License.txt)
