@@ -1,5 +1,8 @@
 **Special Thanks:**
 - Gadom
+- DotS
+- BlackMamba
+- Peresto
 - [Kerbiter](https://github.com/Metadorius)
 - [Starkku](https://github.com/Starkku/)
 - OmegaBolt
