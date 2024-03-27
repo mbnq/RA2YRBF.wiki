@@ -1,8 +1,8 @@
 **Special Thanks:**
-- Gadom
-- DotS
-- BlackMamba
-- Peresto
+- [Gadom](https://steamcommunity.com/id/glonklife/)
+- [DotS](https://steamcommunity.com/id/xnemx/)
+- [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
+- [Peresto](https://steamcommunity.com/id/PERESTO/)
 - [Kerbiter](https://github.com/Metadorius)
 - [Starkku](https://github.com/Starkku/)
 - OmegaBolt
