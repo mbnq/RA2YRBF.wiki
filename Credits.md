@@ -23,7 +23,7 @@
 - CnC Client: https://github.com/Starkku/cncnet-client-mod-base
 - Rampastring: http://www.moddb.com/members/rampastring
 - C&C AI Editor: Askeladd
-- Open Source SHP Builder: Banshee, Stucuk, PaD, VK
+- Open Source SHP Builder: [Banshee, Stucuk, PaD, VK](https://www.ppmsite.com/shpbuilderinfo/)
 - XCC Utilities: Olaf Van Der Spek
 - FinalAlert: Matthias Wagner and Contributors
 - Gimp https://www.gimp.org/
