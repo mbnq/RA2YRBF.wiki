@@ -8,6 +8,9 @@
 - [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
 - EA Los Angeles
 
+
+***
+
 **Additional dependencies:**
 
 - Ares and Syringe: https://github.com/Ares-Developers
@@ -28,3 +31,6 @@
 
 - An author of 3 MCV-style vehicle voxels that I'm using, If you're reading it please let me know. I was unable to find you.
 
+
+***
+_You should be here? I'm very sorry, please let me know and I will fix this asap._
