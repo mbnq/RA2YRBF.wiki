@@ -1,5 +1,5 @@
 **Special Thanks:**
-- [Gadom](https://steamcommunity.com/id/glonklife/)
+- Gadom
 - [DotS](https://steamcommunity.com/id/xnemx/)
 - [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
 - [Peresto](https://steamcommunity.com/id/PERESTO/)
