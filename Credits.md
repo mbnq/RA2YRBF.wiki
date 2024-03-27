@@ -26,6 +26,5 @@
 - [Newtonsoft](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/Newtonsoft.Json.License.txt)
 - [ZLIB](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/ZLIB.License.txt)
 
-- An author of 3 MCV-style vehicle voxels that I'm using, If you're reading it please let me know. I was trying to find you for a long time
-  but was unable to.
+- An author of 3 MCV-style vehicle voxels that I'm using, If you're reading it please let me know. I was unable to find you.
 
