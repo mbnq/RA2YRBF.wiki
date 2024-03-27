@@ -9,7 +9,7 @@
 - [Otamaa](https://github.com/Otamaa)
 - ...and to all cool people from [C&C Mod Haven](https://discord.gg/U556VAdT)
 - [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
-- EA Los Angeles
+- [EA Los Angeles](https://www.ea.com/)
 
 
 ***
