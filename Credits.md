@@ -6,7 +6,7 @@
 - [Kerbiter](https://github.com/Metadorius)
 - [Starkku](https://github.com/Starkku/)
 - [Otamaa](https://github.com/Otamaa)
-- ...and to both cool and rude people from [C&C Mod Haven](https://discord.gg/U556VAdT)
+- ...and to both, cool and rude people from [C&C Mod Haven](https://discord.gg/U556VAdT)
 - [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
 - [EA Los Angeles](https://www.ea.com/)
 
