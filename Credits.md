@@ -32,6 +32,7 @@
 - N++ https://notepad-plus-plus.org/
 - ElevenLabs https://elevenlabs.io/
 - OpenAI https://openai.com/
+- [aitoff](https://pixabay.com/users/aitoff-388338/)
 - [QRes](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/QRes.License.txt)
 - [Newtonsoft](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/Newtonsoft.Json.License.txt)
 - [ZLIB](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/ZLIB.License.txt)
