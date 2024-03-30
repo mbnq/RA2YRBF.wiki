@@ -4,4 +4,4 @@
 
 [GitHub](https://github.com/mbnq/RA2YRBF/releases)
 
-[mbnq.pl](https://mbnq.pl/bf/repository/download/RA2YRBF_0_8_15.zip)
+[mbnq.pl](https://mbnq.pl/bf/repository/download/RA2YRBF_0_8_15.zip) (This link is being updated last)
