@@ -1,3 +1,40 @@
+**Changes in 0.8.17**
+- Increased Maverick (harrier's missile) damage by 15%
+- Humans cannot pick yuri side no more (thanks to mortonpl)
+- Removed random playable option
+- LaserGI can shoot from the buildings now
+- added new (phobos) laser fxes
+- fixed chronomedic autoguard
+- tools folder structure change
+- updated tool bf_brutelizemap
+- destroyable bridges now works
+- bridge strenght from 20k to 10k hp
+- added lifetime to boom particles
+- changed name of laser fence post to emiter
+- buffed jumpjets for players
+- slaves built by player will no longer disappear
+- made some of structures passable to units
+- added new AI boomer trigger for Yuri
+- cartoon fx
+- some minor fixes
+- removed some leftover code
+- removed not needed map files
+- added some cartoon fx particles
+- added option to disable fx particles from the launcher
+- fixed some of minor issues
+- spy vet icon
+- hind is orca fighter now
+- removed tactical drone (was causing desyncs)
+- fixed TooBigToFitUnderBridge (should be only used for voxel-based units)
+- bf_uninstaller.bat updated to not remove player settings
+- removed not needed files
+- AI improvements
+- Uninstaller moved to root
+- readme and credits updated
+- some minor AI changes
+- drones are back and fixed
+- some gui improvements
+
 **Changes in 0.8.08**
 - mod launcher GUI improvements
 - removed some logics that was causing desynchronization in multiplayer
