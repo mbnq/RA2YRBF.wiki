@@ -1,4 +1,4 @@
-**Changes in 0.8.17**
+**Changes till 0.8.17**
 - Increased Maverick (harrier's missile) damage by 15%
 - Humans cannot pick yuri side no more (thanks to [MortonPL](https://github.com/MortonPL/))
 - Removed random playable option
