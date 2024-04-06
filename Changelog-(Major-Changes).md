@@ -1,7 +1,7 @@
 **Changes till 0.8.20**
 
 - added radiation immune to each infantry unit with Teleporter=true as a try to fix nuke desync > ...and it worked
-- fixed all game .ini files for known issues and typos
+- fixed all game .ini files for known issues, typos and leftovers
 - changes in rulesmd.ini and aimd.ini
 - laser fx improvements
 - disabled Yuri's chronomedic > to solve Nuke desync
