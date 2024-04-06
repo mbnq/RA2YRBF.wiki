@@ -1,3 +1,13 @@
+**Changes till 0.8.20**
+
+- added radiation immune to each infantry unit with Teleporter=true as a try to fix nuke desync > ...and it worked
+- fixed all game .ini files for known issues and typos
+- changes in rulesmd.ini and aimd.ini
+- laser fx improvements
+- disabled Yuri's chronomedic > to solve Nuke desync
+- Restored bugged things
+- Reverted to 0.8.16
+
 **Changes till 0.8.17**
 - Increased Maverick (harrier's missile) damage by 15%
 - Humans cannot pick yuri side no more (thanks to [MortonPL](https://github.com/MortonPL/))
