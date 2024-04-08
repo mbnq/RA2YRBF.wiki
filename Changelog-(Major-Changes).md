@@ -1,5 +1,21 @@
-**Changes till 0.8.20**
+**Changes in 0.8.21**
+- removed shield (phobos) from chronomonkey to avoid desyncs
+- changes in demodrop (terrordrop unit) to avoid desyncs with nuke
+- removed CrateGoodie=yes from infantry (just in case)
+- changes in Guard Tower's sensors
+- fixed academy (units will no longer get stuck inside)
+- some minor AI changes
+- updated bf_uninstaller
+- minor changes in ra2md.ini
+- added terrain files to expand71.mix for testing purposes
+- changed flightlevel to default
+- improved fighter planes xp and attack range
+- fixed Yuri's Boomer "logic"
+- fixed some minor issues caused by leftovers
+- buffed terrorists
+- map fixes
 
+**Changes in 0.8.20**
 - added radiation immune to each infantry unit with Teleporter=true as an attempt to fix nuke desync > ...and it worked
 - fixed all game .ini files for known issues, typos and leftovers
 - changes in rulesmd.ini and aimd.ini
