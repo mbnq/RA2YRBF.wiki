@@ -18,6 +18,7 @@
 
 **Additional dependencies:**
 
+- ccmix: https://github.com/omniblade/ccmix
 - Ares and Syringe: https://github.com/Ares-Developers
 - Phobos: https://Phobos.readthedocs.io
 - CnC DDraw: https://github.com/FunkyFr3sh/cnc-ddraw
