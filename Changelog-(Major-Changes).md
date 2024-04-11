@@ -1,3 +1,14 @@
+**Changes in 0.8.22**
+* added experience points multiplier
+* added auto-repair toggle option
+* disabled logs by default
+* added chrono supplies options to client menu
+* removed bf_brutelizemap.zip (no longer needed, custom maps no longer needs to be preprocessed)
+* removed bf_console.zip (no longer needed)
+* maps cleanup
+* added AllyReveal option
+* some other minor fixes
+
 **Changes in 0.8.21**
 - removed shield (phobos) from chronomonkey to avoid desyncs
 - changes in demodrop (terrordrop unit) to avoid desyncs with nuke
