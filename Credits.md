@@ -1,5 +1,5 @@
 **Special Thanks:**
-- [MahBoiDeveloper](https://github.com/MahBoiDeveloper)](https://github.com/MahBoiDeveloper)
+- [MahBoiDeveloper](https://github.com/MahBoiDeveloper)
 - Gadom
 - [DotS](https://steamcommunity.com/id/xnemx/)
 - [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
