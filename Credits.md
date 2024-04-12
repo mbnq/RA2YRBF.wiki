@@ -1,18 +1,18 @@
 **Special Thanks:**
-- [MahBoiDeveloper](https://github.com/MahBoiDeveloper)
-- Gadom
-- [DotS](https://steamcommunity.com/id/xnemx/)
-- [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
-- [Peresto](https://steamcommunity.com/id/PERESTO/)
-- [Kerbiter](https://github.com/Metadorius)
-- [Starkku](https://github.com/Starkku/)
-- [OmegaBolt](http://omegabolt.cncguild.net/)
-- [Otamaa](https://github.com/Otamaa)
-- [MortonPL](https://github.com/MortonPL/)
-- ...and to all cool people from [C&C Mod Haven](https://discord.gg/U556VAdT)
-- [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
-- [EA Los Angeles](https://www.ea.com/)
 
+* [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
+* [DotS](https://steamcommunity.com/id/xnemx/)
+* [EA Los Angeles](https://www.ea.com/)
+* Gadom
+* [Kerbiter](https://github.com/Metadorius)
+* [MahBoiDeveloper](https://github.com/MahBoiDeveloper)
+* [MortonPL](https://github.com/MortonPL/)
+* [OmegaBolt](http://omegabolt.cncguild.net/)
+* [Otamaa](https://github.com/Otamaa)
+* [Peresto](https://steamcommunity.com/id/PERESTO/)
+* [Starkku](https://github.com/Starkku/)
+* [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
+* ...and to all cool people from [C&C Mod Haven](https://discord.gg/U556VAdT)
 
 ***
 
