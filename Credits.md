@@ -18,26 +18,26 @@
 
 **Additional dependencies:**
 
-- ccmix: https://github.com/omniblade/ccmix
+- aitoff: https://pixabay.com/users/aitoff-388338/
 - Ares and Syringe: https://github.com/Ares-Developers
-- Phobos: https://Phobos.readthedocs.io
+- Audacity https://www.audacityteam.org/
+- C&C AI Editor: Askeladd
+- CnC Client: https://github.com/Starkku/cncnet-client-mod-base
 - CnC DDraw: https://github.com/FunkyFr3sh/cnc-ddraw
 - CnC-Net: https://github.com/CnCNet
-- CnC Client: https://github.com/Starkku/cncnet-client-mod-base
-- Rampastring: http://www.moddb.com/members/rampastring
-- aitoff: https://pixabay.com/users/aitoff-388338/
-- C&C AI Editor: Askeladd
-- Open Source SHP Builder: [Banshee, Stucuk, PaD, VK](https://www.ppmsite.com/shpbuilderinfo/)
-- XCC Utilities: Olaf Van Der Spek
+- ccmix: https://github.com/omniblade/ccmix
+- ElevenLabs https://elevenlabs.io/
 - FinalAlert: Matthias Wagner and Contributors
 - Gimp https://www.gimp.org/
 - Image-Line https://www.image-line.com/
-- Audacity https://www.audacityteam.org/
 - N++ https://notepad-plus-plus.org/
-- ElevenLabs https://elevenlabs.io/
-- OpenAI https://openai.com/
-- [QRes](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/QRes.License.txt)
 - [Newtonsoft](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/Newtonsoft.Json.License.txt)
+- OpenAI https://openai.com/
+- Open Source SHP Builder: [Banshee, Stucuk, PaD, VK](https://www.ppmsite.com/shpbuilderinfo/)
+- Phobos: https://Phobos.readthedocs.io
+- [QRes](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/QRes.License.txt)
+- Rampastring: http://www.moddb.com/members/rampastring
+- XCC Utilities: Olaf Van Der Spek
 - [ZLIB](https://github.com/Starkku/cncnet-client-mod-base/blob/master/ClientFiles/Resources/ZLIB.License.txt)
 
 - An author of 3 [MCV-style vehicle voxels](http://bf.mbnq.pl/screens/014720.jpg) that I'm using, If you're reading it please let me know. I was unable to find you.
