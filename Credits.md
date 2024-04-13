@@ -21,6 +21,7 @@
 - aitoff: https://pixabay.com/users/aitoff-388338/
 - Ares and Syringe: https://github.com/Ares-Developers
 - Audacity https://www.audacityteam.org/
+- ArgCmdr: BlueSet http://www.yrargentina.com/old/downloads/shps/BlueSet.zip
 - C&C AI Editor: Askeladd
 - CnC Client: https://github.com/Starkku/cncnet-client-mod-base
 - CnC DDraw: https://github.com/FunkyFr3sh/cnc-ddraw
