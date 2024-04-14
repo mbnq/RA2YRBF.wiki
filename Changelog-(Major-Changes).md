@@ -1,3 +1,23 @@
+**Changes in 0.8.30**
+- changes in random building vehicles
+- added selfheal to tank bunker
+- fixed ore purifier name
+- attempt to fix no free harvester playing some soviets
+- nerf of industrial plant
+- restored crushable trees (may look bad but atleast vehicles doesn't get stuck)
+- removed some leftovers
+- added immune to psionics to chronomonkey
+- added immune to nuke to elite sniper
+- reworked audio samples that were in 44.1khz to 22khz as it should be
+- updated bf_forbiddenallies map and added 2nd version of it
+- blackeagle and blackeagle elite doesn't have to decloak to fire any more
+- updated Pip colors
+- updated OccupyPip colors
+- guardian gi, tesla trooper and flak trooper can occupy buildings now
+- reverted some AI options to defaults
+- added debug options
+- discord integration
+
 **Changes in 0.8.22**
 * added experience points multiplier
 * added auto-repair toggle option
