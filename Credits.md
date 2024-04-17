@@ -6,6 +6,7 @@
 * Gadom
 * [Kerbiter](https://github.com/Metadorius)
 * [MahBoiDeveloper](https://github.com/MahBoiDeveloper)
+* Moose_Knuckle_Legend
 * [MortonPL](https://github.com/MortonPL/)
 * [OmegaBolt](http://omegabolt.cncguild.net/)
 * [Otamaa](https://github.com/Otamaa)
