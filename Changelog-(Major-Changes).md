@@ -1,3 +1,20 @@
+**Changes in 0.8.33**
+- Players cannot choose Yuri as playable side no more (Thanks to [MortonPL](https://github.com/MortonPL))
+- added Repair Drone to random crates (repairs both buildings and vehicles)
+- added Orca Figther to random crates (hunter hover plane shooting rockets)
+- added Stealth Tank to random crates (invisible tank shooting rockets)
+- fixed some bad format sound samples
+- fixed siege chopper not being abble to shoot AA
+- minor fixes in AI
+- Yuri should be able to build his mcv in war factory now
+- Changed scripts for naval ai
+- updated uninstaller
+- disabled occupy for CLEG (temporal warhead caused it to crash)
+- removed duplicated slave from Brute Doomsday gamemode
+- increased adjacent of flak cannon (by 2) and hedgehog (by 1)
+- overall cleanup
+- resized TS models
+
 **Changes in 0.8.30**
 - changes in random building vehicles
 - added selfheal to tank bunker
