@@ -1,3 +1,27 @@
+**Changes in 0.8.34**
+* changes and improvements in AI
+* fixed no harvester when playing some sides
+* changed AI naval script again
+* occupied civ buildings should give bounty now
+* rebalanced building speed of Yuri's basebuilding
+* increased outpost weapon range
+* reworked starting units
+* chronominer should be able to be obtained from crates now
+* rebalanced bounty
+* rebalanced crategoodies
+* reworked titan
+* changes in dropship
+* changes in carryall
+* changes in hind aka orca
+* some other minor changes and improvements
+* some minor changes on cncnet client config files
+* simplified AI Tesla Tower code
+* simplified AI clonned buildings
+* new map "Manhattan Doomsday"
+* titan can crush vehicles and other obstacles now
+* minor fixed in map bfrmx_manhattan
+* fixed rockets of fighter planes 
+
 **Changes in 0.8.33**
 - Players cannot choose Yuri as playable side no more (Thanks to [MortonPL](https://github.com/MortonPL))
 - added Repair Drone to random crates (repairs both buildings and vehicles)
