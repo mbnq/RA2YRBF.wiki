@@ -1,4 +1,5 @@
 **Special Thanks:**
+
 _(alphabetical order)_
 
 * [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
@@ -20,6 +21,7 @@ _(alphabetical order)_
 ***
 
 **Additional dependencies:**
+
 _(alphabetical order)_
 
 - aitoff: https://pixabay.com/users/aitoff-388338/
