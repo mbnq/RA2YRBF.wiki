@@ -1,4 +1,5 @@
 **Special Thanks:**
+_(alphabetical order)_
 
 * [BlackMamba](https://steamcommunity.com/id/99blackmamba03/)
 * [DotS](https://steamcommunity.com/id/xnemx/)
@@ -19,6 +20,7 @@
 ***
 
 **Additional dependencies:**
+_(alphabetical order)_
 
 - aitoff: https://pixabay.com/users/aitoff-388338/
 - Ares and Syringe: https://github.com/Ares-Developers
