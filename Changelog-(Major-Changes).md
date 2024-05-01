@@ -1,3 +1,33 @@
+**Changes in 0.8.35**
+- added meteors
+- removed meteors from bfrmx_manhattan map
+- updated tutorial map
+- uninstaller update
+- minor changes in iron curtain
+- minor AI changes
+- minor fixes
+- removed mapsize label
+- minor fixes in bfrmx_manhattan map
+- improved meteor strike
+- replaced Yuri's cosmonaut with ptero (by Yosef Anan)
+- added code for ptero
+- added ptero sounds
+- meteors explodes on the water now
+- added new EVA speech for meteors
+- iron curtain and chronosphere timer display reenabled
+- attempt to force naval ships with ranged weapons to use them
+- updated tutorial map
+- minor ai edits
+- some minor fixes
+- buffed chaosdrone
+- crazy ivan hp buff
+- fixed stealth tank guardrange
+- attempt to fix virus gun clouds
+- polished Titan unit (new sounds, better animations)
+- fixed bugs in meteor's code
+- added A10 strike superweapon
+- virus gas particles fixed
+
 **Changes in 0.8.34**
 * changes and improvements in AI
 * fixed no harvester when playing some sides
