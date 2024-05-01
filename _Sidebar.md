@@ -8,7 +8,7 @@
 
 [- Changelog](https://github.com/mbnq/RA2YRBF/wiki/Changelog-(Major-Changes))
 
-[- Known Issues]()
+[- Known Issues](https://github.com/mbnq/RA2YRBF/wiki/Known-Issues)
 
 [- Credits](https://github.com/mbnq/RA2YRBF/wiki/Credits)
 
