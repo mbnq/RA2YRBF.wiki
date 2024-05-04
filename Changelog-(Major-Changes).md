@@ -1,3 +1,25 @@
+**Changes in 0.8.36**
+- Siege Chopper has green rad laser now
+- Reworked lobby gui
+- Added meteor ratio to gui
+- Added AI base size to gui
+- Added AI pathfinding tick rate to gui
+- Added attack rate to gui
+- Added AI stray option to gui
+- Added disable AI chrono button to gui (as re/dc countermeasure in mp)
+- Added chronosupplies dropdown to gui
+- Some minor changes to Yuri's units related
+- Added ai sellback option to gui
+- Added lionking.shp by Yosef Anan
+- Cleared debug options
+- Fixed allied/soviet cnst gui name (thanks to GerHaLe)
+- Removed chronosupplies checkbox
+- Added TiberiumRemains to harvesters/miners
+- Repair cost increased
+- AI update and cleanup
+- Some mapfixes
+- General code cleanup
+
 **Changes in 0.8.35**
 - added meteors
 - removed meteors from bfrmx_manhattan map
