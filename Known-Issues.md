@@ -5,3 +5,7 @@
 3.) (All) Using Chrono Legionnaire to "freeze" enemy unit on the bridge and then destroying it may cause unit being frozen infinidatelly thus making game impossible to finish if shortgame is not enabled
 
 4.) (All) same like above, but "freezing" enemy unit between laser fence emiters and then killing it when it's "frozen" by turning laser fence all will make it impossible to kill
+
+5.) (Multiplayer) Radiation may cause dc/re
+
+6.) When you send WarMiner and Chronominer in group (both damaged and full storage) to repair depo they will break and chronominer will be unable to harvest or deploy
