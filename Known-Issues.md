@@ -8,4 +8,4 @@
 
 5.) (Multiplayer) Radiation may cause dc/re
 
-6.) When you send WarMiner and Chronominer in group (both damaged and full storage) to repair depo they will break and chronominer will be unable to harvest or deploy
+6.) (???) When you send WarMiner and Chronominer in group (both damaged and full storage) to repair depo they will break and chronominer will be unable to harvest or deploy
