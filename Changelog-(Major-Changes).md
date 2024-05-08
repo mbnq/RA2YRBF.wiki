@@ -1,3 +1,28 @@
+**Changes in 0.8.38**
+- added SW cost dd to gui
+- inc. cost of demodrop
+- removed eva lost notiffication from some planes
+- ptero is invisible when not moving or when not attacking now
+- improvements in manhattan map (v6->v7)
+- added gattling cannon players version (in random building vehicles)
+- minor changes in random defence buildings
+- added new weapon sounds for Hind(Orca) and Wolverine
+- added propaganda speeches to propaganda truck
+- AI update
+- fixed ptero name
+- added leadershiprating to important infantry units
+- removed phobos custom radiation
+- removed aoe heal from ambu
+- removed SparkParticles from healing, just in case
+- removed phobos custom radiation
+- removed aoe heal from ambu
+- removed SparkParticles from healing, just in case
+- switch phobos38 -> phobos39
+- changed WTC settings
+- removed all rubbles
+- changes in bronto settings
+- removed not needed comments
+
 **Changes in 0.8.36**
 - Siege Chopper has green rad laser now
 - Reworked lobby gui
