@@ -13,3 +13,5 @@
 [- Credits](https://github.com/mbnq/RA2YRBF/wiki/Credits)
 
 [- Download mirrors](https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
+
+[- Join us on Disord](https://discord.gg/d4M3JvJJ)
