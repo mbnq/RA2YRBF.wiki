@@ -14,4 +14,4 @@
 
 [- Download mirrors](https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
 
-[- Join us on Disord](https://discord.gg/d4M3JvJJ)
+[- Join us on Discord](https://discord.gg/d4M3JvJJ)
