@@ -1,3 +1,42 @@
+**Changes in 0.8.40**
+- chronomonkey's shield is back
+- chronomonkey is no longer immune to radiation
+- added a '6 minutes' option to chrono supplies dropdown in gui
+- random crates checkbox is back
+- fixed defaults for chrono supplies in lobby gui
+- buffed FV+GGI weapons
+- wolverine's ROT increased
+- bronto can be disabled with disable chrono checkbox
+- nerfed bronto
+- fixed some shadows
+- seal and tanya has sensors now
+- harriers can be build as soon as player gets an airpod
+- some fixes in animaldoomsday gamemode
+- virus particles buff
+- minor changes in goodie cratess logic
+- increased ptero flying loop volume
+- pavement size increased
+- hospital should be passable for units now
+- fixed some t-rex' code
+- AI should rebuild their conyards more in the basecenter now
+- mapfix for amazon map
+- mapfix for bfrmx_mp04t8
+- mapfix for tutorial map 
+- updated phobos Starkku's goodie crates build
+- removed vehicle cap in crates
+- added chronobox (lootbox)
+- added chronobox money cost to swcost dropdown in the client gui
+- an attempt to fix ai 'no sell back' checkbox
+- added moneybox (money transfer between players)
+- added toogle lootboxes checkbox to the client gui
+- removed tiberium spawn from lootboxes
+- an attempt to switch into Phobos Include (and Inheritance) instead of Ares' one
+- no need techlab to build ships any more, only conyard and vehfactory are needed
+- very minor Yuri naval AI changes
+- overall AI improvements
+- some other minor cnc-net client gui improvements
+- minor cleaning and removed some obsolete code
+
 **Changes in 0.8.38**
 - added SW cost dd to gui
 - inc. cost of demodrop
