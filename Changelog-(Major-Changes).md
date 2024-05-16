@@ -1,3 +1,31 @@
+**Changes in 0.8.41**
+- changed Yuri's crew from E1 to INIT
+- A10 buff
+- zombie gamemode update, fixes and improvements
+- added CnCNet maps
+- some minor unit weapons changes
+- brute doomsday gamemode update, fixes and improvements
+- increased build limit for aircraft carrier and decreased its price
+- audio fixes
+- updated with latest phobos b40
+- added The Lion King for Animal Doomsday Yuri's forces
+- guardian gi buffed
+- Tesla Anihilator removed from chrono supplies
+- prism tower can support ally tower now
+- grinder works for ally now
+- allies AI has Prism towers now instead of Tesla ones
+- prism forwarding fixeed
+- removing phobos ai attack scripts (was causing melee units to get stuck instead of attacking)
+- ai rework
+- tactical drone is back
+- AI cleanup & improvements
+- changes in chronomonkey, bruteprime and t-rex
+- restored old demodrop sw
+- each tech outpost will give power production bonus up to 6 powerplants
+- code cleanup
+- some other minor changes
+- some other improvements
+
 **Changes in 0.8.40**
 - chronomonkey's shield is back
 - chronomonkey is no longer immune to radiation
