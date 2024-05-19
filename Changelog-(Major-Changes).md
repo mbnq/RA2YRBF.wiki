@@ -1,3 +1,21 @@
+**Changes in 0.8.42**
+- code cleanup
+- added remixed version of map Unrepent
+- added TS Mamooth Mk.2 tank to goodiecrates
+- AI ally will no longer build too many navalyards
+- Lion King nerf
+- added shield for Lion King
+- Walls are back
+- Crazy Ivan damage buff
+- Grand Cannon range buff
+- Virus damage buff
+- added AI missions timings to cgui
+- tactical drone weapon restored
+- Orca Fighter has new missiles
+- goodie crates balancing
+- AI update
+- other minor fixes
+
 **Changes in 0.8.41**
 - changed Yuri's crew from E1 to INIT
 - A10 buff
