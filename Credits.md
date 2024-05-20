@@ -16,7 +16,7 @@ _(alphabetical order)_
 * [Starkku](https://github.com/Starkku/)
 * [Yosef Anan](https://www.youtube.com/@StarTube2)
 * [Westwood Studios](https://en.wikipedia.org/wiki/Westwood_Studios)
-* ...and to all cool people from [C&C Mod Haven](https://discord.gg/U556VAdT)
+* ...and to all cool people from [C&C Mod Haven](https://discord.gg/tSJyDFAQnf)
 
 ***
 
