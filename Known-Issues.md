@@ -6,7 +6,8 @@
 
 4.) (???) When you send WarMiner and Chronominer in group (both damaged and full storage) to repair depo they will break and chronominer will be unable to harvest or deploy
 
-fixed) ~~(Multiplayer) Radiation may cause dc/re~~
 
-fixed) ~~(Multiplayer) When undeploying vehicles desynchronisation may occur, don't click too often to deploy a vehicle.~~ 
+Fixed:
+ ~~(Multiplayer) Radiation may cause dc/re~~
+~~(Multiplayer) When undeploying vehicles desynchronisation may occur, don't click too often to deploy a vehicle.~~ 
 
