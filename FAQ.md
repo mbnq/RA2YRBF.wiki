@@ -56,9 +56,6 @@
 
           3.) unpack and install the new version of the mod
 
-          alt.) (optional) if you have good internet connection you can delete game then veriffy files with Steam or EA
-                after that unpack and install the new version of the mod
-
 
 8.) Q: How to run BF directly from the Steam Library?
 
