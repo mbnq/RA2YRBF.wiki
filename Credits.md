@@ -24,6 +24,7 @@ _(alphabetical order)_
 
 _(alphabetical order)_
 
+- Adobe Firefly: https://firefly.adobe.com/
 - aitoff: https://pixabay.com/users/aitoff-388338/
 - Ares and Syringe: https://github.com/Ares-Developers
 - Audacity https://www.audacityteam.org/
