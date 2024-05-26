@@ -1,3 +1,32 @@
+**Changes in 0.8.43**
+- "Disable cartoon fx" checkbox will disable critanim too now
+- added phobos 41
+- fixed chronomonkey's shield
+- added Tint for some units 
+- added Elite Conscript
+- added disable brontosaurus checkbox
+- fix for aisellback
+- minor client gui changes
+- Virus buff
+- Chronomedic buff
+- Howitzer (Arty) buff
+- Crazy Ivan buff
+- AircraftCarrier buff
+- grand cannon buff
+- DRED nerf
+- walls buff
+- MCG buff
+- fixed minor issues
+- loot rebalance
+- Excavator can destroy terrain obstacles now
+- fixed too high movement speed bonus from lootbox
+- fixed chronotroops, will no longer bug cells
+- fixed chronolegion, will no longer bug cells
+- added autoupdater script
+- updated uninstaller
+- major code cleanup
+- some other minor adjustments
+
 **Changes in 0.8.42**
 - code cleanup
 - added remixed version of map Unrepent
