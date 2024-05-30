@@ -1,3 +1,15 @@
+**Changes in 0.8.44**
+- fixes in veteran and elite abilities
+- disabled more tiberium checkbox, causing: 0xC0000005 at 0x005657A5
+- minor changes in forcemapoptions.ini
+- added new remix of map "Streets of Gold"
+- added mapconvert script (extension)
+- updater patch
+- updated checkINI.bat
+- removed destroyable bridges checkbox
+- added bridges hp dropdown to cgui
+- added loot profiles dropdown to cgui
+
 **Changes in 0.8.43**
 - "Disable cartoon fx" checkbox will disable critanim too now
 - added phobos 41
