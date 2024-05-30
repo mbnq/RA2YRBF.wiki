@@ -544,3 +544,5 @@
 - Same with Fail-cars, like above, for both players and AI - makes AI base not get spammed
 - Added Critical hits
 - Added animations for crit, punch (enemy crit), healing, repair, and more
+
+[Older Changelogs](<https://bruteforcemod.blogspot.com/>)
