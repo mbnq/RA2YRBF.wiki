@@ -1,10 +1,18 @@
-[ModDB](https://www.moddb.com/mods/cc-brute-force/downloads/ra2yrbruteforce)
+# **Download mirrors:**
 
-[NexusMods](https://www.nexusmods.com/commandandconquerredalert2/mods/138)
+* [ModDB](https://www.moddb.com/mods/cc-brute-force/downloads/ra2yrbruteforce)
 
-[GitHub](https://github.com/mbnq/RA2YRBF/releases)
-_(Latest version will have the highest version number in .zip name)_
+> > _(Main download place)_
 
-[mbnq.pl](https://bf.mbnq.pl/patch/ra2yrbf_patch.zip) 
-_(This should be always the latest version as this file is being used by autoupdater,_
-_however due to this, it does not use https protocol)_
+* [NexusMods](https://www.nexusmods.com/commandandconquerredalert2/mods/138)
+
+> > _(This mirror usually is available after ~24 hours since it has to be reviewed manually)_
+
+* [GitHub](https://github.com/mbnq/RA2YRBF/releases)
+
+> > _(Latest version will have the highest version number in .zip name)_
+
+* [mbnq.pl](https://bf.mbnq.pl/patch/ra2yrbf_patch.zip) 
+
+> > _(This should be always the latest version as this file is being used by autoupdater,_
+> > _however due to this, it does not use https protocol)_
