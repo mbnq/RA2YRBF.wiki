@@ -10,8 +10,8 @@
 
 * [GitHub](https://github.com/mbnq/RA2YRBF/releases)
 
-> > _(Latest version will have the highest version number in .zip name)_
-> > _(This repository also contains almost all older versions of the mod)_
+> > _(Latest version will have the highest version number in .zip name,_
+> > _This repository also contains almost all older versions of the mod)_
 
 * [mbnq.pl](https://bf.mbnq.pl/patch/ra2yrbf_patch.zip) 
 
