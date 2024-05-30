@@ -4,4 +4,5 @@
 
 [GitHub](https://github.com/mbnq/RA2YRBF/releases)
 
-[mbnq.pl](https://mbnq.pl/bf/repository/download/RA2YRBF_0_8_2280.zip) (This link is being updated last)
+[mbnq.pl](https://bf.mbnq.pl/patch/ra2yrbf_patch.zip) 
+(This should be always the latest version as this file is being used by autoupdater)
