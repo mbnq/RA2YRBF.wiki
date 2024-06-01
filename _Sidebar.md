@@ -1,5 +1,7 @@
 [- Home](https://github.com/mbnq/RA2YRBF/wiki)
 
+[- Project in hold](https://github.com/mbnq/RA2YRBF/wiki/Project-in-hold)
+
 [- Readme](https://github.com/mbnq/RA2YRBF/blob/main/README.md)
 
 [- FAQ](https://github.com/mbnq/RA2YRBF/wiki/FAQ)
@@ -14,4 +16,3 @@
 
 [- Download mirrors](https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
 
-[- Join us on Discord](https://discord.gg/d4M3JvJJ)
