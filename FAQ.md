@@ -36,14 +36,17 @@
 
       A: Thats related to Windows protection for files downloaded from the web. 
 
-	   1.) redownload RA2YRBF_0_X_XX.zip again (https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
+	   1.) run bf_updater.bat and proceed
+
+	   or:
+
+	   1.) redownload RA2YRBF_0_X_XX.zip manually (https://github.com/mbnq/RA2YRBF/wiki/Download-mirrors)
 
 	   2.) click on the downloaded .zip file with right mouse button, then Properties
 
 	   3.) look for Unblock option, use it and press ok
 
 	   4.) now unzip and copy files to your RA2YR game directory again from unblocked .zip
-
 
 7.) Q: I have already installed an older version of the mod, how do I update it?
 
