@@ -1,3 +1,8 @@
+**Changes in 0.8.4527**
+- AI fixes
+- GUI fixes
+- latest Phobos
+
 **Changes in 0.8.44**
 - fixes in veteran and elite abilities
 - disabled more tiberium checkbox, causing: 0xC0000005 at 0x005657A5
